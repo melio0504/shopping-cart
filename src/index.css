@@ -1,1 +1,89 @@
 @import url("https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Bebas+Neue&display=swap");
+
+:root {
+  --color-black: #080808;
+  --color-red: #c40019;
+  --color-white: #ffffff;
+  --color-ink: #151515;
+  --color-muted: #6a6a6a;
+  --color-border: #e6e6e6;
+  --color-surface: #f6f6f6;
+  --shadow-soft: 0 8px 28px rgba(0, 0, 0, 0.08);
+  --shadow-card: 0 14px 24px rgba(0, 0, 0, 0.12);
+
+  --radius-sm: 4px;
+  --radius-md: 10px;
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4rem;
+
+  --font-display: "Bebas Neue", sans-serif;
+  --font-body: "Barlow", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  background:
+    radial-gradient(circle at 12% 18%, #ffffff 0%, #f4f4f4 38%, #ececec 100%),
+    linear-gradient(140deg, rgba(196, 0, 25, 0.03), rgba(0, 0, 0, 0.04));
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.container {
+  width: min(1200px, 100% - 2rem);
+  margin-inline: auto;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-3);
+}
+
+.page-section {
+  padding-block: var(--space-5);
+}
+
+.error-text {
+  color: var(--color-red);
+  margin-bottom: var(--space-2);
+}
